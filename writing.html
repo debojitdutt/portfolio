@@ -55,5 +55,11 @@
   <p class="qed" aria-hidden="true">&#8718;</p>
 
 </main>
+  <script>
+  document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(function (a) {
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+</script>
 </body>
 </html>
